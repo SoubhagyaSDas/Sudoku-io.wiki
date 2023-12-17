@@ -1,4 +1,4 @@
-Two scripts and two log files were created for backend testing (following plan described on "Testing Plan" Wiki).
+Two scripts and two log files were created for backend testing (following plan described on "Testing Plan" Wiki). These files can be found in the Sudoku-backend folder.
 
 ### Scripts
 
